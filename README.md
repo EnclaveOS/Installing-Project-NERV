@@ -112,7 +112,7 @@ Once flashing is complete, you must reboot back into recovery:
 
 ---
 
-## 6. Flashing Project NERV and Atlas Kernel
+## 6. Flashing Project NERV
 
 *(If you see mount errors from your device during this step, it is normal and should resolve itself afterwards.)*
 
@@ -133,15 +133,7 @@ Use the same method you used in Step 5 (External Storage or ADB Sideload) to fla
     adb sideload /path/to/the/nerv.zip
     ```
 
-### Step 6.2: Flash Atlas Kernel (`atlas_kernel.zip`)
-
-Immediately after the ROM flash completes, flash the Atlas Kernel **without rebooting**.
-
-1.  Still in the TWRP Install menu, tap the **"Add more Zips"** button (if available) or go back and tap **Install** again.
-2.  Select the **`Atlas Kernel`** zip file.
-3.  **Swipe to flash** the kernel.
-
-### Step 6.3: Wipe and Reboot
+### Step 6.2: Wipe and Reboot
 
 This is the final cleaning step before booting the new ROM.
 
